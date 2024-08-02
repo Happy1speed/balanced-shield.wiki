@@ -4,6 +4,7 @@ Axes and swords can't be changed with tags currently.
 This will change in a future release.
 
 Tags are as follows:
+
 "power_full_hit"; Deals all 12 points
 
 "power_half_hit"; Deals 6 points
@@ -17,6 +18,8 @@ Tags are as follows:
 
 Additionally, there are some tags for defining "tiers" of shields.
 The "shield" tag should just be applied to everything that counts as a shield but doesn't extend ShieldItem in the code.
+
+By Default, a regular shield is disabled for 200 ticks.
 
 "shield_tier_one" has 50 less ticks of cooldown when disabled.
 "shield_tier_two" has 100 less ticks of cooldown when disabled.
