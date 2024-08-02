@@ -1,4 +1,4 @@
-You can edit how much shield tolerance you want on a weapon with tags.
+**You can edit how much shield tolerance you want on a weapon with tags.**
 
 Axes and swords can't be changed with tags currently.
 This will change in a future release.
