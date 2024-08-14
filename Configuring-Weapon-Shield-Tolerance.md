@@ -8,10 +8,15 @@ Tags are as follows:
 
 The rest are self-explanatory:
 "power_sixteen_hit"
+
 "power_twelve_hit"
+
 "power_six_hit"
+
 "power_four_hit"
+
 "power_three_hit"
+
 "power_two_hit"
 
 By Default, swords are in "power_four_hit" and axes are in "power_twelve_hit".
@@ -25,8 +30,11 @@ If the Shield Item has one of the tier tags, it's not necessary to add it.
 By Default, a regular shield is disabled for 200 ticks.
 
 "shield_tier_one": 170 ticks
+
 "shield_tier_two": 150 ticks
+
 "shield_tier_three": 130 ticks
+
 "shield_tier_four": 100 ticks
 
 The Netherite shield from Guarding is in the "shield_tier_two" tag.
@@ -35,9 +43,13 @@ You may also use some tags to define how much shield tolerance ("Charges") a shi
 If the shield item is not in any of these tags, _it defaults to 12_.
 
 "tier_one_charge": 6
+
 "tier_two_charges": 8
+
 "tier_three_charges": 12
+
 "tier_four_charges": 16
+
 "tier_five_charges": 20
 
 **Note that "tier_one_charge" is not plural while the other ones are.**
