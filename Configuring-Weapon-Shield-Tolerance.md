@@ -6,7 +6,8 @@
 Tags are as follows:
 "power_full_hit"; Deals all points, regardless of shield tier.
 
-The rest are self-explanatory:
+The rest are fairly self-explanatory:
+
 "power_sixteen_hit"
 
 "power_twelve_hit"
@@ -53,4 +54,6 @@ If the shield item is not in any of these tags, _it defaults to 12_.
 "tier_five_charges": 20
 
 **Note that "tier_one_charge" is not plural while the other ones are.**
+
+
 An examples section will be made at some point.
