@@ -41,8 +41,9 @@ The rest are fairly self-explanatory:
 
 
 Additionally, there are some tags for defining "tiers" of shields.
-The "shield" tag should just be applied to everything that counts as a shield but doesn't extend ShieldItem in the code.
-If the Shield Item has one of the tier tags, it's not necessary to add it.
+The "shield" tag has been reworked in the latest versions.
+**Anything that does not have the balanced shield "shield" tag will not reduce shield tolerance when you block with it.**
+
 
 By Default, a regular shield is disabled for 200 ticks.
 
