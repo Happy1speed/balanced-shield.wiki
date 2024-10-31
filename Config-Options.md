@@ -23,3 +23,4 @@ Goes well with Guarding's shield parry feature.
 
 "block_parry_tick_window"
 Used in block parrying. the time you have from the beginning of blocking to successfully trigger a block parry, in game ticks.
+By Default, this is 3 to match guarding's parry time.
