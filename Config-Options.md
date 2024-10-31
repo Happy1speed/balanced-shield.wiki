@@ -16,3 +16,10 @@ Indirect magic sources are non-status effect magic sources like splash potions a
 "default_entity_hit_points"
 How much shield tolerance a melee attack from a non-player entity does.
 This is overridden by the entity power hit tags and item power hit tags.
+
+"block_parry_enabled"
+If True, timing a block within a certain number of ticks ("block_parry_tick_window") will not take away shield tolerance points.
+Goes well with Guarding's shield parry feature.
+
+"block_parry_tick_window"
+Used in block parrying. the time you have from the beginning of blocking to successfully trigger a block parry, in game ticks.
