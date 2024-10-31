@@ -70,6 +70,16 @@ If the shield item is not in any of these tags, _it defaults to 12_.
 
 "tier_five_charges": 20
 
+"tier_six_charges": 24
+
+"tier_seven_charges": 28
+
+"tier_eight_charges": 32
+
+"tier_nine_charges": 36
+
+"tier_ten_charges": 40
+
 **Note that "tier_one_charge" is not plural while the other ones are.**
 
 
